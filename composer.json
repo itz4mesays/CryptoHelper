@@ -1,0 +1,35 @@
+{
+    "name": "oyedele/crypto-helper",
+    "description": "This is a Laravel/PHP helper function for encryption and decryption of data using OPENSSL",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Oyedele\\CryptoHelper\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Oyedele\\CryptoHelper\\Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Oyedele Olufemi"
+        }
+    ],
+    "extra": {
+    "laravel": {
+        "providers": [
+            "Oyedele\\CryptoHelper\\CryptoHelperServiceProvider"
+        ]
+    }},
+    "minimum-stability": "dev",
+     "require": {
+        "php": ">=8.0",
+        "illuminate/support": "^9.0|^10.0|^11.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "11.5.x-dev"
+    }
+}
